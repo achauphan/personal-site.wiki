@@ -14,7 +14,7 @@
 3) Copy text generated in the `csr.pem` file and use that for the certificate activation for the website
 where the SSL certificate was purchased from.
 
-4) Submit SSl certificate.
+4) Submit SSL certificate.
 
 
 ## Creating CNAME record as a Domain Control Validation (DCV) method for SSL cert.
